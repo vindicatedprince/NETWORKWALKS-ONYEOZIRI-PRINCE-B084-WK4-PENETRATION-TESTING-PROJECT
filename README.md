@@ -95,4 +95,10 @@ Proof-of-exploitation screenshots live in [`/evidence`](./evidence). They are em
 
 ---
 
-*Prepared by **Prince** for the NetworkWalks Week 4 Penetration Testing Project. For educational/portfolio purposes — authorised lab target only.*
+# 👤 Author
+
+**Prince Odinakachi Onyeoziri** 
+**Cybersecurity Intern B084**
+Github [@vindicatedprince](https://github.com/vindicatedprince)
+LinkedIn: [https://www.linkedin.com/in/onyeoziri-prince](https://www.linkedin.com/in/onyeoziri-prince-b4387a348/))
+
